@@ -24,7 +24,7 @@ All builds, unit tests, lint checks, and APK artifacts are executed automaticall
 
 1. Open the **Actions** tab on GitHub.
 2. Select the latest **Android CI - Build & Test APKs** run.
-3. Download **`AccessRec-debug-apk`** (installable directly on your Android device) or **`AccessRec-release-unsigned-apk`**.
+3. Download **`AccessRec-release-apk`** or **`AccessRec-debug-apk`** — both are consistently signed using the persistent keystore stored in GitHub Actions Secrets (`SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS`, `SIGNING_KEY_PASSWORD`) so updates install seamlessly over previous builds.
 
 ## Setup on Device
 
