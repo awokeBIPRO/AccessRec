@@ -22,9 +22,9 @@
 
 All builds, unit tests, lint checks, and APK artifacts are executed automatically via GitHub Actions in [`.github/workflows/android-ci.yml`](.github/workflows/android-ci.yml):
 
-1. Open the **Actions** tab on GitHub.
-2. Select the latest **Android CI - Build & Test APKs** run.
-3. Download **`AccessRec-release-apk`** or **`AccessRec-debug-apk`** — both are consistently signed using the persistent keystore stored in GitHub Actions Secrets (`SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS`, `SIGNING_KEY_PASSWORD`) so updates install seamlessly over previous builds.
+1. Open the [**Releases**](https://github.com/awokeBIPRO/AccessRec/releases) page on GitHub (published automatically on every build with incrementing version numbers).
+2. Download **`AccessRec-v1.0.<build>-release.apk`** (or the debug APK) — both are consistently signed using the persistent keystore stored in GitHub Actions Secrets (`SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS`, `SIGNING_KEY_PASSWORD`) so updates install seamlessly over previous builds.
+3. Build artifacts and test/lint reports are also available under the **Actions** tab.
 
 ## Setup on Device
 
