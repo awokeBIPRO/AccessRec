@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AccessRec</string>
+    <string name="accessibility_service_label">AccessRec UI Recorder</string>
+    <string name="accessibility_service_description">Records the Android Accessibility node hierarchy (view IDs, class names, text, content descriptions, bounds, and flags) per frame or on UI change for UI automation developers.</string>
+    <string name="tile_label">AccessRec</string>
+    <string name="notification_channel_name">Recording Status</string>
+    <string name="notification_channel_desc">Shows live status and quick controls while AccessRec is recording Accessibility frames.</string>
+</resources>
